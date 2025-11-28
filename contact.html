@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Contact — Houndekon Jean Bosco</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <!-- header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="mono">Jean&nbsp;Bosco</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="motivations.html">Motivations</a>
+        <a href="competences.html">Compétences</a>
+        <a href="projets.html">Projets</a>
+        <a href="preuves.html">Preuves</a>
+        <a href="contact.html" class="active cta">Contact / CV</a>
+      </nav>
+      <button id="burger" class="burger">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contact</h1>
+    <p>Vous pouvez me contacter pour toute information complémentaire :</p>
+    <ul>
+      <li><strong>Email :</strong> <a href="mailto:jeanbosco@example.com">jeanbosco@example.com</a></li>
+      <li><strong>GitHub :</strong> <a href="https://github.com/votre-profil" target="_blank">github.com/votre-profil</a></li>
+    </ul>
+
+    <h2>Télécharger le CV</h2>
+    <p><a class="button" href="assets/docs/CV_JeanBosco.pdf" download>Télécharger CV (PDF)</a></p>
+
+    <h2>Formulaire rapide</h2>
+    <form id="contactForm" action="#" onsubmit="alert('Formulaire local — configurez une action serveur ou formspree'); return false;">
+      <label>Nom</label>
+      <input type="text" name="name" required />
+      <label>Email</label>
+      <input type="email" name="email" required />
+      <label>Message</label>
+      <textarea name="message" rows="4" required></textarea>
+      <button type="submit" class="button">Envoyer</button>
+    </form>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
